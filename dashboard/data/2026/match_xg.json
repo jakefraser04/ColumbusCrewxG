@@ -628,5 +628,23 @@
     "cumulative_goals": 58,
     "rolling_xg_for": 1.6799999999999997,
     "rolling_xg_ag": 1.8579999999999999
+  },
+  {
+    "date": "2026-11-28",
+    "opponent": "Inter Miami CF",
+    "venue": "Home",
+    "goals_for": 1,
+    "goals_ag": 0,
+    "xg_for": 1.8,
+    "xg_ag": 1.08,
+    "xg_diff": 0.72,
+    "result": "W",
+    "xg_result": "xW",
+    "deserved": true,
+    "cumulative_xg": 53.73,
+    "cumulative_xga": 49.86,
+    "cumulative_goals": 59,
+    "rolling_xg_for": 1.656,
+    "rolling_xg_ag": 1.58
   }
 ]

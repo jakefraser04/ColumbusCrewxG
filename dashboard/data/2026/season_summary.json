@@ -1,15 +1,15 @@
 {
   "team": "Columbus Crew",
   "season": "2026",
-  "matches": 35,
-  "wins": 15,
+  "matches": 36,
+  "wins": 16,
   "draws": 4,
   "losses": 16,
-  "total_xg_for": 51.93,
-  "total_xg_ag": 48.78,
-  "total_goals": 58,
-  "xg_diff": 3.18,
+  "total_xg_for": 53.73,
+  "total_xg_ag": 49.86,
+  "total_goals": 59,
+  "xg_diff": 3.9,
   "lucky_wins": 3,
   "unlucky_losses": 3,
-  "deserved_pct": 42.9
+  "deserved_pct": 44.4
 }
