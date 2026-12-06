@@ -646,5 +646,23 @@
     "cumulative_goals": 59,
     "rolling_xg_for": 1.656,
     "rolling_xg_ag": 1.58
+  },
+  {
+    "date": "2026-12-06",
+    "opponent": "New England Revolution",
+    "venue": "Away",
+    "goals_for": 1,
+    "goals_ag": 2,
+    "xg_for": 2.14,
+    "xg_ag": 2.41,
+    "xg_diff": -0.26,
+    "result": "L",
+    "xg_result": "xD",
+    "deserved": false,
+    "cumulative_xg": 55.87,
+    "cumulative_xga": 52.27,
+    "cumulative_goals": 60,
+    "rolling_xg_for": 1.814,
+    "rolling_xg_ag": 1.8519999999999999
   }
 ]
