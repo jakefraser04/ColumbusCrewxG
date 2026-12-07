@@ -653,16 +653,16 @@
     "venue": "Away",
     "goals_for": 1,
     "goals_ag": 2,
-    "xg_for": 2.14,
-    "xg_ag": 2.41,
-    "xg_diff": -0.26,
+    "xg_for": 2.29,
+    "xg_ag": 2.17,
+    "xg_diff": 0.12,
     "result": "L",
     "xg_result": "xD",
     "deserved": false,
-    "cumulative_xg": 55.87,
-    "cumulative_xga": 52.27,
+    "cumulative_xg": 56.02,
+    "cumulative_xga": 52.03,
     "cumulative_goals": 60,
-    "rolling_xg_for": 1.814,
-    "rolling_xg_ag": 1.8519999999999999
+    "rolling_xg_for": 1.8439999999999999,
+    "rolling_xg_ag": 1.8039999999999998
   }
 ]

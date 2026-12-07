@@ -35,4 +35,4 @@ date,opponent,venue,goals_for,goals_ag,xg_for,xg_ag,xg_diff,result,xg_result,des
 2026-11-07,Chicago Fire FC,Away,4,3,1.7,3.42,-1.72,W,xL,False,50.01,47.51,55,1.342,2.086
 2026-11-21,Inter Miami CF,Away,3,0,1.92,1.27,0.65,W,xW,True,51.93,48.78,58,1.6799999999999997,1.8579999999999999
 2026-11-28,Inter Miami CF,Home,1,0,1.8,1.08,0.72,W,xW,True,53.73,49.86,59,1.656,1.58
-2026-12-06,New England Revolution,Away,1,2,2.14,2.41,-0.26,L,xD,False,55.87,52.27,60,1.814,1.8519999999999999
+2026-12-06,New England Revolution,Away,1,2,2.29,2.17,0.12,L,xD,False,56.02,52.03,60,1.8439999999999999,1.8039999999999998
